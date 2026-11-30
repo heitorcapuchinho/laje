@@ -1,0 +1,21 @@
+.titulo-pagina{
+    font-size: 160px;
+    margin-top: 24px;
+}
+.subtitulo-pagina{
+    font-size: 22px;
+    max-width: 640px;
+    margin-top: 16px;
+}
+.filtros{
+    margin-top: 48px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.filtro{
+    border: 2px solid var(--tinta);
+    padding: 8px 18px;
+    font-size: 15px;
+    font-weight: 600;
+}
